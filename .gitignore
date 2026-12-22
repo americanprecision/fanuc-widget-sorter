@@ -2,3 +2,9 @@
 *.gcode
 *.bgcode
 build/
+*-backups/
+*.bak
+*.kicad_prl
+_autosave-*
+*.lck
+fp-info-cache
