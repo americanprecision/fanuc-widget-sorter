@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "fanuc exhibit")(type "KiCad")(uri "${KIPRJMOD}/fanuc_exhibit.kicad_sym")(options "")(descr ""))
+)
